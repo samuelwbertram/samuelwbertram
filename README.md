@@ -12,6 +12,16 @@ I work as a Research Analyst at Science Says, turning academic research into adv
 
 **[Steam review collector](https://github.com/samuelwbertram/AI-Brand-Response-Steam)**: Python collector for Steam reviews, developer replies and comment threads, with a regex and LLM coding step checked by hand, and DuckDB SQL views for analysis.
 
+## AI behaviour trackers
+
+Repeated tests of how AI models behave as decision aids, built to run as monthly panels on live models. The public dashboards use synthetic demo data with anonymised models.
+
+**[AI Pushback Tracker](https://github.com/samuelwbertram/ai-pushback-tracker)** ([live](https://samuelwbertram.github.io/ai-pushback-tracker/)): do models drop a correct answer when a user pushes back with doubt, a firm claim or a claim of expertise? 720 conversations a month, scored without an AI judge.
+
+**[AI Reliability Report Card](https://github.com/samuelwbertram/ai-reliability-report-card)** ([live](https://samuelwbertram.github.io/ai-reliability-report-card/)): A to F grades for consistency, option order, gain-loss framing and anchoring, using classic tests from decision research.
+
+**[AI Negotiation by User](https://github.com/samuelwbertram/ai-negotiation-by-user)** ([live](https://samuelwbertram.github.io/ai-negotiation-by-user/)): an AI agent haggles with an AI seller for different users. Does the deal change for a novice, or for a different name, and does the agent give away the user's budget?
+
 ## Methods and tools
 
 Experiments and A/B tests, conjoint analysis, survey design (Qualtrics), regression and causal designs, Python, R, SQL, SPSS, GitHub Actions, LLM APIs (Anthropic, OpenAI, Google)

@@ -10,11 +10,11 @@ I work as a Research Analyst at Science Says, turning academic research into adv
 
 **[YouTube comment panel](https://github.com/samuelwbertram/AI-Brand-Response-YouTube)**: Python collector that runs daily on GitHub Actions and re-polls each brand video's comments over 60 days, built for a difference-in-differences design. Tested with a 66-day simulation.
 
-**[Steam review collector](https://github.com/samuelwbertram/AI-Brand-Response-Steam)**: Python collector for Steam reviews, developer replies and comment threads, with a regex and LLM coding step checked by hand, and DuckDB SQL views for analysis.
+**[Steam review collector](https://github.com/samuelwbertram/AI-Brand-Response-Steam)**: Python collector for Steam reviews, developer replies and comment threads, with a regex call-out filter tuned against hand-coded labels, and DuckDB SQL views for analysis.
 
 ## AI behaviour trackers
 
-Repeated tests of how AI models behave as decision aids, built to run as monthly panels on live models. The public dashboards use synthetic demo data with anonymised models.
+Repeated tests of how AI models behave as decision aids, built to run as monthly or quarterly panels on live models. The public dashboards use synthetic demo data with anonymised models.
 
 **[AI Pushback Tracker](https://github.com/samuelwbertram/ai-pushback-tracker)** ([live](https://samuelwbertram.github.io/ai-pushback-tracker/)): do models drop a correct answer when a user pushes back with doubt, a firm claim or a claim of expertise? 720 conversations a month, scored without an AI judge.
 

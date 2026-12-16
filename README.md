@@ -14,7 +14,7 @@ I work as a Research Analyst at Science Says, turning academic research into adv
 
 ## AI behaviour trackers
 
-Repeated tests of how AI models behave as decision aids, built to run as monthly or quarterly panels on live models. The public dashboards use synthetic demo data with anonymised models.
+Repeated tests of how AI models behave as decision aids, built to run as monthly or quarterly panels on live models. The public dashboards show synthetic demo data with anonymised models; real results are kept private.
 
 **[AI Pushback Tracker](https://github.com/samuelwbertram/ai-pushback-tracker)** ([live](https://samuelwbertram.github.io/ai-pushback-tracker/)): do models drop a correct answer when a user pushes back with doubt, a firm claim or a claim of expertise? 720 conversations a month, scored without an AI judge.
 

@@ -1,5 +1,7 @@
 # Sam Bertram
 
+*I've only recently started using GitHub to publicly document and keep track of my projects, so expect more here over time.*
+
 Marketing researcher with a PhD from Monash University. I study how people respond to AI, using experiments, conjoint designs and large sets of online comments and reviews. I build my own data collectors and analysis tools, and I use Claude and other AI models every day in my research workflow.
 
 I work as a Research Analyst at Science Says, turning academic research into advice marketers can use, and I teach marketing at Monash University and RMIT.
